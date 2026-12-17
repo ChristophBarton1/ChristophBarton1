@@ -1,4 +1,4 @@
-<a href="https://christophbarton.com"><img src="assets/head-earth.svg" width="100%" alt="Christoph Barton, full-stack developer in Vienna. I build web products end to end and keep them running. Six years in web teams. Alongside my full-time job I built CookFuse (a grocery receipt becomes a pantry and recipes), ggez.gg (20 million matches a month), Earth Mood News (an interactive news atlas) and PromptShelf (reusable prompts, in development)." /></a>
+<a href="https://christophbarton.com"><img src="assets/head-earth.svg?v=2" width="100%" alt="Christoph Barton, full-stack developer in Vienna. I build web products end to end and keep them running. Six years in web teams. Alongside my full-time job I built CookFuse (a grocery receipt becomes a pantry and recipes), ggez.gg (20 million matches a month), Earth Mood News (an interactive news atlas) and PromptShelf (reusable prompts, in development)." /></a>
 
 I'm a full-stack developer in Vienna. For six years I have built websites and web applications in small teams. Next to my job I build my own products and keep them running. Most of my code is in private repositories, so this page describes the work instead of linking to it.
 
@@ -12,7 +12,7 @@ I'm a full-stack developer in Vienna. For six years I have built websites and we
 
 **[Earth Mood News](https://earth-mood-news.vercel.app)** lets you compare news coverage across countries and revisit earlier headlines. I built the globe with React, D3 and Canvas. A scheduled GitHub Actions workflow saves each edition so the map, rankings and stories stay in sync as you move through time.
 
-**PromptShelf** saves prompts and turns them into reusable mini-tools with variables. SvelteKit, Cloudflare D1 and Drizzle. Private and still in development.
+**[PromptShelf](https://christophbarton.com/portfolio/promptshelf/)** turns saved prompts into editable forms. I built a searchable library of 120 templates and an editor that updates every occurrence of a variable as you type. Built with SvelteKit, TypeScript, Drizzle and Cloudflare D1. Currently in development.
 
 **[STS2 Hub](https://sts2-hub.pages.dev)** is a fan-made companion for Slay the Spire 2 with a deck builder, a card database, a tier list and guides in nine languages. SvelteKit and Tailwind on Cloudflare. The [code is public](https://github.com/ChristophBarton1/Slay-the-Spire-2-Plattform-Free).
 
@@ -21,7 +21,7 @@ Two smaller tools are public: **[Context Grabber](https://github.com/ChristophBa
 <a href="https://ggez.gg"><img src="assets/card-ggez-top.svg" width="100%" alt="ggez.gg: League of Legends stats, builds, tier lists and an AI coach" /></a>
 <a href="https://cookfuse.app"><img src="assets/card-cookfuse-shot.svg" width="100%" alt="CookFuse: receipt to pantry to recipes" /></a>
 <a href="https://earth-mood-news.vercel.app"><img src="assets/card-earthmood-turn.svg?v=2" width="100%" alt="Earth Mood News showing Austria on the globe, its score and the headlines from 28 October 2026" /></a>
-<img src="assets/card-promptshelf-shot.svg?v=2" width="100%" alt="PromptShelf: reusable prompts and mini-tools (private repository)" />
+<a href="https://christophbarton.com/portfolio/promptshelf/"><img src="assets/card-promptshelf-shot.svg?v=3" width="100%" alt="PromptShelf showing a code review template with editable language and review focus" /></a>
 <a href="https://sts2-hub.pages.dev"><img src="assets/card-sts2-shot.svg" width="100%" alt="STS2 Hub: fan-made Slay the Spire 2 hub with deck builder, card database and guides" /></a>
 <a href="https://github.com/ChristophBarton1/Context-Finder"><img src="assets/card-context-grabber.svg?v=3" width="100%" alt="Context Grabber: one-click bug reports for AI-built apps" /></a>
 <a href="https://github.com/ChristophBarton1/Multi-Agent-for-Terminal-Claude-Open-Ai-Grok"><img src="assets/card-multi-agent.svg?v=3" width="100%" alt="Multi-Agent Terminal: Claude, GPT and Grok in parallel" /></a>
