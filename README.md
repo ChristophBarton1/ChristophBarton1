@@ -23,6 +23,7 @@ I'm a full-stack developer in Vienna. For six years I have built websites and we
 <a href="https://ggez.gg"><img src="assets/card-ggez-top.svg" width="100%" alt="ggez.gg: League of Legends stats, builds, tier lists and an AI coach" /></a>
 <a href="https://cookfuse.app"><img src="assets/card-cookfuse-shot.svg" width="100%" alt="CookFuse: receipt to pantry to recipes" /></a>
 <a href="https://earth-mood-news.vercel.app"><img src="assets/card-earthmood-turn.svg?v=2" width="100%" alt="Earth Mood News showing Austria on the globe, its score and the headlines from 28 October 2026" /></a>
+<a href="https://blitzimage.com"><img src="assets/card-blitzimage.svg" width="100%" alt="BlitzImage start page with the field to drop images on and the button to check a website" /></a>
 <a href="https://christophbarton.com/portfolio/promptshelf/"><img src="assets/card-promptshelf-shot.svg?v=3" width="100%" alt="PromptShelf showing a code review template with editable language and review focus" /></a>
 <a href="https://github.com/ChristophBarton1/Context-Finder"><img src="assets/card-context-grabber.svg?v=4" width="100%" alt="Context Grabber showing a failed checkout request, the selected Pay button and a masked token" /></a>
 <a href="https://github.com/ChristophBarton1/Multi-Agent-for-Terminal-Claude-Open-Ai-Grok"><img src="assets/card-multi-agent.svg?v=4" width="100%" alt="Multi-Agent Terminal running a local Builder and Reviewer in parallel" /></a>
