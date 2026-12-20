@@ -12,6 +12,8 @@ I'm a full-stack developer in Vienna. For six years I have built websites and we
 
 **[Earth Mood News](https://earth-mood-news.vercel.app)** lets you compare news coverage across countries and revisit earlier headlines. I built the globe with React, D3 and Canvas. A scheduled GitHub Actions workflow saves each edition so the map, rankings and stories stay in sync as you move through time.
 
+**[BlitzImage](https://blitzimage.com)** converts and compresses images to WebP and AVIF in the browser, so the files never leave the device. A website check reads the pages of a site and lists which images are larger than needed and which kinds of hidden data they carry, such as location or camera details. The same check is available to Claude and ChatGPT through an MCP server. Built with TypeScript, Rust and WebAssembly and hosted in Nuremberg. Live since December 2026.
+
 **[PromptShelf](https://christophbarton.com/portfolio/promptshelf/)** turns saved prompts into editable forms. I built a searchable library of 120 templates and an editor that updates every occurrence of a variable as you type. Built with SvelteKit, TypeScript, Drizzle and Cloudflare D1. Currently in development.
 
 **[Context Grabber](https://github.com/ChristophBarton1/Context-Finder)** turns browser errors, failed requests and a selected element into a bug report. I can review what goes into the report before sharing it.
